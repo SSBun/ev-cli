@@ -1,4 +1,4 @@
-# ev-cli
+# @ssbun/ev-cli
 
 English vocabulary CLI for Chinese speakers — SM-2 spaced repetition in the terminal.
 
@@ -17,9 +17,9 @@ Built-in word packs sourced from [KyleBing/english-vocabulary](https://github.co
 ## Install
 
 ```bash
-npm install -g ev-cli
+npm install -g @ssbun/ev-cli
 # or
-npx ev-cli --help
+npx @ssbun/ev-cli --help
 ```
 
 Requires Node.js >= 20.
@@ -53,6 +53,7 @@ ev-cli config --pack cet6                     # Switch active word pack
 ev-cli config --new-per-day 20                # New words per day (default: 15)
 ev-cli config --review-limit 50               # Max reviews per session (default: 100)
 ev-cli config --backup-dir ~/path/to/cloud    # Set backup directory
+ev-cli config --backup-icloud                 # Set backup to iCloud Drive
 ```
 
 ### Backup & Sync

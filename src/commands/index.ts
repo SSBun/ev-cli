@@ -15,7 +15,7 @@ export function createProgram(): Command {
   const program = new Command()
 
   program
-    .name('ev-cli')
+    .name('@ssbun/ev-cli')
     .description('English vocabulary CLI — learn words with spaced repetition')
     .version('0.1.0')
 

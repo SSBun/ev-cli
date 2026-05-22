@@ -1,5 +1,5 @@
 {
-  "name": "ev-cli",
+  "name": "@ssbun/ev-cli",
   "version": "0.1.0",
   "description": "English vocabulary CLI for Chinese speakers — SM-2 spaced repetition in the terminal",
   "type": "module",
