@@ -65,13 +65,12 @@ async function reviewOne(
   entry: WordEntry,
   direction?: 'en2cn' | 'cn2en',
 ): Promise<{ rating: Rating } | 'cancel'> {
-  const dir = direction ?? card!.direction
-  clack.note(formatWordFront(entry, dir))
+  clack.note(formatWordFront(entry, 'en2cn'))
 
   const reveal = await clack.text({ message: '按回车显示答案', placeholder: '' })
   if (clack.isCancel(reveal)) return 'cancel'
 
-  console.log(formatWordBack(entry, dir))
+  console.log(formatWordBack(entry, 'en2cn'))
   if (entry.example) console.log(chalk.gray(`  💬 ${entry.example}`))
 
   const rating = await clack.select<{ value: Rating; label: string }[], Rating>({
